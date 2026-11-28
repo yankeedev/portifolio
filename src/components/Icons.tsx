@@ -40,19 +40,3 @@ export function StackOverflowIcon({ className }: IconProps) {
     </svg>
   )
 }
-
-export function ArrowUpRightIcon({ className }: IconProps) {
-  return (
-    <svg {...iconBase} className={className}>
-      <path d="M9 5h10v10h-2V8.414l-8.293 8.293-1.414-1.414L15.586 7H9V5Z" />
-    </svg>
-  )
-}
-
-export function CopyIcon({ className }: IconProps) {
-  return (
-    <svg {...iconBase} className={className}>
-      <path d="M8 8V6.75A2.75 2.75 0 0 1 10.75 4h8.5A2.75 2.75 0 0 1 22 6.75v8.5A2.75 2.75 0 0 1 19.25 18H18v1.25A2.75 2.75 0 0 1 15.25 22h-8.5A2.75 2.75 0 0 1 4 19.25v-8.5A2.75 2.75 0 0 1 6.75 8H8Zm2.75-2a1.25 1.25 0 0 0-1.25 1.25v8.5c0 .69.56 1.25 1.25 1.25h8.5c.69 0 1.25-.56 1.25-1.25v-8.5c0-.69-.56-1.25-1.25-1.25h-8.5ZM6.75 10a.75.75 0 0 0-.75.75v8.5c0 .414.336.75.75.75h8.5a.75.75 0 0 0 .75-.75V17h-4.75A2.75 2.75 0 0 1 8.5 14.25V10H6.75Z" />
-    </svg>
-  )
-}

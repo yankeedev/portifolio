@@ -37,6 +37,7 @@ export const profile = {
   availability: 'Open to internships & graduate roles',
   email: 'emerybarame@gmail.com',
   discord: 'angry_dolphin',
+  discordUrl: 'https://discord.com/',
   linkedin: 'https://www.linkedin.com/in/emery-barame-610297288/',
   stackOverflow: 'https://stackoverflow.com/users/33345222/yankee',
 } as const
