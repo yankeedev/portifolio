@@ -16,7 +16,7 @@ export default function Hero() {
           </div>
 
           <h1>
-            Hi, I'm <span className="gradient-text">{profile.name}</span>.
+            Turning <span className="gradient-text">caffeine</span> into production code.
           </h1>
           <p className="hero-role">{profile.role}</p>
           <p className="hero-headline">{profile.headline}</p>
