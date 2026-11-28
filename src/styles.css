@@ -166,6 +166,25 @@ button {
   transform: translateX(4px);
 }
 
+.button-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  flex: 0 0 auto;
+}
+
+.cv-button--compact {
+  min-height: 40px;
+  padding: 0.5rem 1rem;
+  font-size: 0.82rem;
+}
+
+.cv-button--compact .button-icon {
+  width: 16px;
+  height: 16px;
+}
+
 .button--primary {
   background: linear-gradient(120deg, var(--accent), #8b7bff 45%, var(--accent-2));
   color: #fff;
@@ -694,6 +713,7 @@ button {
 }
 
 .edu-card,
+.experience-card,
 .strength-card {
   padding: 1.6rem;
   border: 1px solid var(--border);
@@ -705,6 +725,7 @@ button {
 }
 
 .edu-card:hover,
+.experience-card:hover,
 .strength-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow);
@@ -729,14 +750,19 @@ button {
 }
 
 .edu-card h3,
+.experience-card h3,
 .strength-card h3 {
   margin: 0.45rem 0 0.35rem;
   font-size: 1.15rem;
 }
 
-.edu-card p:last-child {
+.edu-card p {
   color: var(--muted);
   font-size: 0.92rem;
+}
+
+.edu-card p + p {
+  margin-top: 0.15rem;
 }
 
 .strength-card ul {
@@ -756,6 +782,51 @@ button {
 .strength-card li span {
   color: var(--accent-2);
   font-weight: 700;
+}
+
+.experience-card ul {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.1rem;
+}
+
+.experience-card li {
+  padding-left: 0.9rem;
+  border-left: 2px solid rgba(109, 94, 252, 0.35);
+}
+
+.experience-card strong {
+  display: block;
+  color: var(--text);
+  font-size: 0.92rem;
+}
+
+.experience-card li span {
+  display: block;
+  color: var(--accent);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.experience-card li p {
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+.language-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-top: 1.2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.language-row strong {
+  color: var(--text);
 }
 
 /* Skills */
@@ -1047,6 +1118,14 @@ button {
   transform: translateY(-1px);
 }
 
+.footer-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
 .footer-social {
   display: flex;
   align-items: center;
@@ -1309,6 +1388,10 @@ button {
   }
 
   .footer-inner nav {
+    justify-content: flex-start;
+  }
+
+  .footer-actions {
     justify-content: flex-start;
   }
 

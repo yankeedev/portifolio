@@ -1,10 +1,11 @@
-import { profile } from '../data'
+import { experience, languages, profile } from '../data'
 import SectionHeading from './SectionHeading'
 
 const strengths = [
   'Comfortable learning new stacks quickly',
   'Care about readable code and good tests',
-  'Enjoy solving problems with practical tools',
+  'Project management and stakeholder communication',
+  'Teamwork, time management and public relations',
 ]
 
 export default function About() {
@@ -32,9 +33,23 @@ export default function About() {
               <span className="edu-icon" aria-hidden="true">🎓</span>
               <div>
                 <p className="eyebrow">Education</p>
-                <h3>{profile.university}</h3>
-                <p>Software development studies · Expected {profile.graduationYear}</p>
+                <h3>{profile.degree}</h3>
+                <p>{profile.university}</p>
+                <p>{profile.location} · Expected {profile.graduationYear} · GPA {profile.gpa}</p>
               </div>
+            </div>
+
+            <div className="experience-card">
+              <h3>Experience</h3>
+              <ul>
+                {experience.map((item) => (
+                  <li key={`${item.organization}-${item.period}`}>
+                    <strong>{item.role}</strong>
+                    <span>{item.organization} · {item.period}</span>
+                    <p>{item.description}</p>
+                  </li>
+                ))}
+              </ul>
             </div>
 
             <div className="strength-card">
@@ -47,6 +62,13 @@ export default function About() {
                   </li>
                 ))}
               </ul>
+              <div className="language-row">
+                {languages.map((language) => (
+                  <span key={language.name}>
+                    <strong>{language.name}</strong> · {language.level}
+                  </span>
+                ))}
+              </div>
             </div>
           </aside>
         </div>

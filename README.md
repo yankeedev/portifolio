@@ -13,6 +13,7 @@ Built with **React + TypeScript + Vite** and styled with a light white-glass des
 - Responsive project cards
 - Scroll-reveal and hover animations with reduced-motion support
 - Footer contact icons for email, Discord, LinkedIn and Stack Overflow
+- Generated PDF CV with a **Download CV** button in the hero and footer
 
 ## Tech stack
 
@@ -41,6 +42,16 @@ npm run preview
 ```
 
 The deployable files are generated in `dist/`.
+
+### CV PDF
+
+`npm run build` automatically generates `public/Emery-Barame-CV.pdf` from `scripts/generate-cv.mjs`, so the file is copied into `dist/` and the **Download CV** buttons work after deployment. To regenerate it without a full build:
+
+```bash
+npm run generate:cv
+```
+
+Edit `scripts/generate-cv.mjs` whenever the CV content changes. It is generated from the details supplied by Emery: ALU Bachelor of Software Engineering student (GPA 3.8/4.0), based in Kigali, and experience at Frontier Policlinic and ICP Dev Rwanda Blockchain.
 
 ## Customise
 
@@ -75,6 +86,7 @@ This is a static Vite site, so it can be deployed to Netlify, Vercel, GitHub Pag
 src/
   components/
     About.tsx
+    CVButton.tsx  Download CV link used in the hero and footer
     Footer.tsx
     Header.tsx
     Hero.tsx
@@ -85,4 +97,8 @@ src/
   data.ts       Editable text, skills, projects and links
   styles.css    Design system and responsive rules
   App.tsx       Page composition and scroll-reveal observer
+public/
+  Emery-Barame-CV.pdf  Generated downloadable CV
+scripts/
+  generate-cv.mjs      Source for the PDF CV
 ```

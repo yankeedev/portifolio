@@ -22,30 +22,42 @@ export interface Project {
   repo?: string
 }
 
+export interface Experience {
+  role: string
+  organization: string
+  period: string
+  description: string
+}
+
 export const profile = {
   name: 'Emery Barame',
   role: 'Junior Software Developer',
+  degree: 'Bachelor of Software Engineering',
   university: 'African Leadership University (ALU)',
+  location: 'Kigali, Rwanda',
+  gpa: '3.8/4.0',
   graduationYear: '2027',
   headline: 'I build clear, dependable software — and I am just getting started.',
   summary:
-    'Junior software developer and ALU student graduating in 2027. I work across Java, React, Python and DevOps, with a focus on writing code that is easy to understand, test and ship.',
+    'Aspiring Software Engineer based in Kigali, Rwanda, completing a Bachelor of Software Engineering at ALU with a 3.8/4.0 GPA. I work across Java, React, Python and DevOps, and I am looking for an internship or entry-level role on a dynamic team.',
   about: [
-    'I am Emery, a software developer early in my career and currently studying at the African Leadership University. I enjoy taking an idea from a rough sketch all the way to something people can actually use.',
-    'My strongest areas are Java for backend and object-oriented programming, React and TypeScript for the frontend, Python for scripting and automation, and DevOps practices like version control, containers and CI/CD. I am looking for an internship, graduate role or collaborative project where I can keep learning while contributing from day one.',
+    'I am Emery, a software developer early in my career, based in Kigali, Rwanda, and currently pursuing a Bachelor of Software Engineering at the African Leadership University with a 3.8/4.0 GPA. I enjoy taking an idea from a rough sketch all the way to something people can actually use.',
+    'My strongest areas are Java for backend and object-oriented programming, React and TypeScript for the frontend, Python for scripting and automation, and DevOps practices like version control, containers and CI/CD. I am seeking an internship or entry-level software engineering position where I can contribute from day one while continuing to learn.',
   ],
-  availability: 'Open to internships & graduate roles',
+  availability: 'Open to internships & entry-level roles',
   email: 'emerybarame@gmail.com',
   discord: 'angry_dolphin',
   discordUrl: 'https://discord.com/',
   linkedin: 'https://www.linkedin.com/in/emery-barame-610297288/',
   stackOverflow: 'https://stackoverflow.com/users/33345222/yankee',
+  cvUrl: '/Emery-Barame-CV.pdf',
+  cvFileName: 'Emery-Barame-CV.pdf',
 } as const
 
 export const stats = [
   { value: '2027', label: 'Expected graduation' },
-  { value: '4', label: 'Core skill areas' },
-  { value: 'ALU', label: 'University' },
+  { value: '3.8', label: 'GPA / 4.0' },
+  { value: 'Kigali', label: 'Based in Rwanda' },
 ] as const
 
 export const skills: Skill[] = [
@@ -110,6 +122,32 @@ export const projects: Project[] = [
     repo: 'https://github.com/your-username/deploy-demos',
   },
 ]
+
+export const experience: Experience[] = [
+  {
+    role: 'Patient Care Representative',
+    organization: 'Frontier Policlinic',
+    period: '2025 - 2026',
+    description: 'Managed patient inquiries, registration and service workflows.',
+  },
+  {
+    role: 'Software Engineering Intern',
+    organization: 'ICP Dev Rwanda Blockchain',
+    period: '2025',
+    description: 'Worked on medical systems, server bug fixing and payment method integration.',
+  },
+  {
+    role: 'Internship Training',
+    organization: 'ICP Dev Blockchain Internship Training',
+    period: '2024 - 2025',
+    description: 'Assisted with project budgeting, emerging software trends research and competitive strategy analysis.',
+  },
+]
+
+export const languages = [
+  { name: 'English', level: 'Fluent' },
+  { name: 'French', level: 'Basic knowledge' },
+] as const
 
 export const navLinks = [
   { label: 'About', href: '#about' },

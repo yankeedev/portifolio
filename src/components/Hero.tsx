@@ -1,4 +1,5 @@
 import { profile, skills, stats } from '../data'
+import CVButton from './CVButton'
 
 export default function Hero() {
   return (
@@ -25,6 +26,7 @@ export default function Hero() {
               View my work
               <span aria-hidden="true">→</span>
             </a>
+            <CVButton />
             <a className="button button--secondary" href="#contact">
               Get in touch
             </a>
