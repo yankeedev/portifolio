@@ -61,6 +61,7 @@ Most of the content lives in `src/data.ts`:
 - Replace the three **sample projects** with real work and add `link` and/or `repo` where available.
 - Edit `about`, `headline`, `skills` and `stats` to match your voice.
 - The graduation year is set to `2027`.
+- To change the hero photo, replace `assests/img.jpg`; Vite imports it directly into the build.
 
 Colours, spacing and responsive breakpoints are in `src/styles.css`. The browser title and search description are in `index.html`.
 

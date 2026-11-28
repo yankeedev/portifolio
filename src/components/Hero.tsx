@@ -1,4 +1,5 @@
-import { profile, skills, stats } from '../data'
+import heroImage from '../../assests/img.jpg'
+import { profile, stats } from '../data'
 import CVButton from './CVButton'
 
 export default function Hero() {
@@ -42,35 +43,32 @@ export default function Hero() {
           </dl>
         </div>
 
-        <div className="hero-visual" aria-hidden="true">
-          <div className="visual-ring visual-ring--outer" />
-          <div className="visual-ring visual-ring--inner" />
-          <div className="profile-panel">
+        <div className="hero-visual">
+          <div className="visual-ring visual-ring--outer" aria-hidden="true" />
+          <div className="visual-ring visual-ring--inner" aria-hidden="true" />
+          <div className="profile-panel hero-photo-panel">
             <div className="panel-top">
               <span className="window-dot window-dot--red" />
               <span className="window-dot window-dot--yellow" />
               <span className="window-dot window-dot--green" />
-              <span className="panel-file">about-emery.tsx</span>
+              <span className="panel-file">emery.jpg</span>
             </div>
-            <div className="panel-body">
-              <div className="avatar" aria-hidden="true">
-                <span>{'</>'}</span>
-              </div>
-              <p className="panel-label">const developer = {'{'}</p>
-              <p className="panel-line"><span>name:</span> "{profile.name}",</p>
-              <p className="panel-line"><span>role:</span> "{profile.role}",</p>
-              <p className="panel-line"><span>school:</span> "{profile.university}",</p>
-              <p className="panel-line"><span>graduating:</span> {profile.graduationYear},</p>
-              <p className="panel-label">{'}'}</p>
-              <div className="panel-chips">
-                {skills.map((skill) => (
-                  <span key={skill.name}>{skill.name}</span>
-                ))}
+            <div className="hero-photo-frame">
+              <img
+                className="hero-photo"
+                src={heroImage}
+                alt={`${profile.name}, ${profile.role}`}
+                width="1920"
+                height="2560"
+              />
+              <div className="hero-photo-caption">
+                <strong>{profile.name}</strong>
+                <span>{profile.role}</span>
               </div>
             </div>
           </div>
-          <div className="floating-badge floating-badge--top">{'< / >'}</div>
-          <div className="floating-badge floating-badge--bottom">git push ✓</div>
+          <div className="floating-badge floating-badge--top" aria-hidden="true">{'< / >'}</div>
+          <div className="floating-badge floating-badge--bottom" aria-hidden="true">git push ✓</div>
         </div>
       </div>
     </section>
